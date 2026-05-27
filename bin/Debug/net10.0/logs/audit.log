@@ -1,0 +1,45 @@
+2026-05-27 17:10:08|SYSTEM|Application started
+2026-05-27 17:10:57|ADD|Record added: 9c5a7010-7608-4609-a5e1-1bd313d34f23 (Diamond Lock, Batch: 001)
+2026-05-27 17:11:10|READ|Retrieved all 1 active records
+2026-05-27 17:12:07|DELETE|Record soft deleted: 9c5a7010-7608-4609-a5e1-1bd313d34f23
+2026-05-27 17:12:16|READ|Retrieved all 0 active records
+2026-05-27 17:12:55|DELETE|Record hard deleted: 9c5a7010-7608-4609-a5e1-1bd313d34f23
+2026-05-27 17:13:05|ERROR|Soft delete failed: Record not found.
+2026-05-27 17:13:18|READ|Retrieved all 0 active records
+2026-05-27 17:17:40|SYSTEM|Application started
+2026-05-27 17:18:38|SYSTEM|Application started
+2026-05-27 17:18:57|SYSTEM|Application started
+2026-05-27 17:19:26|SYSTEM|Application started
+2026-05-27 17:22:39|SYSTEM|Application started
+2026-05-27 17:23:37|ADD|Record added: 3c481649-1b32-45ae-bd41-43e455218cef (Gold, Batch: 0001)
+2026-05-27 17:23:46|READ|Retrieved all 1 active records
+2026-05-27 17:23:53|SEARCH|Search by product name 'GOld': 1 results
+2026-05-27 17:24:12|SEARCH|Search by batch code '3c481649-1b32-45ae-bd41-43e455218cef': 0 results
+2026-05-27 17:24:35|SEARCH|Search by batch code '3c481649-1b32-45ae-bd41-43e455218cef': 0 results
+2026-05-27 17:24:56|SEARCH|Search by batch code '001': 1 results
+2026-05-27 17:30:37|READ|Retrieved all 1 active records
+2026-05-27 17:31:14|DELETE|Record soft deleted: 3c481649-1b32-45ae-bd41-43e455218cef
+2026-05-27 17:31:29|DELETE|Record hard deleted: 3c481649-1b32-45ae-bd41-43e455218cef
+2026-05-27 17:40:33|SYSTEM|Application started
+2026-05-27 17:40:36|READ|Retrieved all 0 active records
+2026-05-27 17:41:10|ADD|Record added: 4b94da04-2dd8-452d-a61c-7d70f2a2de9d (fan, Batch: 001)
+2026-05-27 17:41:19|SEARCH|Search by product name 'fan': 1 results
+2026-05-27 17:42:57|SYSTEM|Application started
+2026-05-27 17:43:00|READ|Retrieved all 1 active records
+2026-05-27 17:43:31|SYSTEM|Application started
+2026-05-27 17:43:33|READ|Retrieved all 1 active records
+2026-05-27 17:43:47|SYSTEM|Application started
+2026-05-27 17:43:50|READ|Retrieved all 1 active records
+2026-05-27 17:44:05|READ|Record retrieved: 4b94da04-2dd8-452d-a61c-7d70f2a2de9d
+2026-05-27 17:44:31|UPDATE|Record updated: 4b94da04-2dd8-452d-a61c-7d70f2a2de9d
+2026-05-27 17:44:36|READ|Retrieved all 1 active records
+2026-05-27 17:45:15|DELETE|Record soft deleted: 4b94da04-2dd8-452d-a61c-7d70f2a2de9d
+2026-05-27 17:45:25|SEARCH|Search by product name 'fan': 0 results
+2026-05-27 17:45:36|REPORT|Inventory summary report generated
+2026-05-27 18:30:17|SYSTEM|Application started
+2026-05-27 18:30:22|READ|Retrieved all 1 inactive records
+2026-05-27 18:30:50|READ|Record retrieved: 4b94da04-2dd8-452d-a61c-7d70f2a2de9d
+2026-05-27 18:30:54|RESTORE|Record restored to active: 4b94da04-2dd8-452d-a61c-7d70f2a2de9d
+2026-05-27 18:36:56|SYSTEM|Application started
+2026-05-27 18:37:28|ERROR|Add failed: Expiration date cannot be in the past.
+2026-05-27 18:37:45|READ|Retrieved all 1 active records

@@ -1,0 +1,14 @@
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\bin\Debug\net10.0\InventoryBatchSystemKent.exe
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\bin\Debug\net10.0\InventoryBatchSystemKent.deps.json
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\bin\Debug\net10.0\InventoryBatchSystemKent.runtimeconfig.json
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\bin\Debug\net10.0\InventoryBatchSystemKent.dll
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\bin\Debug\net10.0\InventoryBatchSystemKent.pdb
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\InventoryBatchSystemKent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\InventoryBatchSystemKent.AssemblyInfoInputs.cache
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\InventoryBatchSystemKent.AssemblyInfo.cs
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\InventoryBatchSystemKent.csproj.CoreCompileInputs.cache
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\InventoryBatchSystemKent.dll
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\refint\InventoryBatchSystemKent.dll
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\InventoryBatchSystemKent.pdb
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\InventoryBatchSystemKent.genruntimeconfig.cache
+C:\Users\nino\Desktop\Kent\InventoryBatchSystemKent\InventoryBatchSystemKent\obj\Debug\net10.0\ref\InventoryBatchSystemKent.dll
